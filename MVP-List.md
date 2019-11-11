@@ -25,3 +25,7 @@ Passionfruit, based roughly on OKCupid, is a full-stack social media application
 ### 6. Messaging
 * Users can send and receive messages and keep a log of all previous conversations
 * Users can initiate a conversation to an un-matched user, but can only continue the conversation if the other user likes them back
+
+### 7. Production README
+
+### 8. Hosting on Heroku

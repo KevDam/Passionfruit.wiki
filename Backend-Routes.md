@@ -21,8 +21,8 @@
 * `POST /api/conversations` - initiates a new conversation with another user
 
 ### Messages
-* `GET /api/conversations/:conversationId` - returns all messages for that specific conversation
-* `POST /api/conversations/:conversationId` - send a new message
+* `GET /api/conversations/:conversationId/messages` - returns all messages for that specific conversation
+* `POST /api/conversations/:conversationId/messages` - send a new message
 
 ### Questions
 * `GET /api/questions` - returns index of answered questions

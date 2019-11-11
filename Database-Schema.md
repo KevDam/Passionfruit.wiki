@@ -42,6 +42,7 @@
 | id              | integer       | not null, primary key          |
 | associated_passion | string     | not null                       |
 | location        | string        | not null                       |
+| time            | datetime      | not null                       |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 

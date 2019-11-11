@@ -10,6 +10,7 @@
 | email           | string        | not null, unique, indexed      |
 | password_digest | string        | not null                       |
 | img_url         | string        | not null                       |
+| gender          | string        | not null                       |
 | location        | string        | not null                       |
 | bio             | text          |                                |
 | age             | integer       | not null                       |

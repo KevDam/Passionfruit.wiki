@@ -26,6 +26,15 @@
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
 
+### User Passions
+| Column Name     | Data Type     | Details                        |
+| --------------- | ------------- | ------------------------------ |
+| id              | integer       | not null, primary key          |
+| user_id         | integer       | not null                       |
+| passion_id      | integer       | not null                       |
+| created_at      | datetime      | not null                       |
+| updated_at      | datetime      | not null                       |
+
 ### Date Ideas
 | Column Name     | Data Type     | Details                        |
 | --------------- | ------------- | ------------------------------ |

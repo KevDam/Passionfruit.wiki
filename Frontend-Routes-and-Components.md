@@ -11,6 +11,7 @@
 * `/conversations` - Index of all conversations
 * `/conversations/:conversationId` - Lists all messages for a specific conversation
 * `/passions` - Index of available passions, user can select their relevant interests
+* `/passions/:passionId/events` - Index of available events nearby that pertain to the user's passions
 
 
 ## Component Hierarchy

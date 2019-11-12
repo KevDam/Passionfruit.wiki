@@ -29,6 +29,13 @@
         initiatorId: "422"
         receiverId: "6901"
       }
+    },
+    messages: {
+       id: 5891,
+       senderId: 1,
+       recipientId: 36,
+       conversationId: 683,
+       body: "Hey!"
     }
   },
   errors: {

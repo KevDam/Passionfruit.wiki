@@ -9,9 +9,9 @@
 | email           | string        | not null, unique, indexed      |
 | password_digest | string        | not null                       |
 | gender          | string        | not null                       |
-| location        | string        | not null                       |
+| location        | integer       | not null                       |
 | bio             | text          |                                |
-| age             | integer       | not null                       |
+| birthday        | date          | not null                       |
 | session_token   | string        | not null, unique               |
 | looking_for     | string        | not null, in: ['dating', 'friends'] |
 | created_at      | datetime      | not null                       |

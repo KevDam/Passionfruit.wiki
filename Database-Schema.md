@@ -5,15 +5,14 @@
 | Column Name     | Data Type     | Details                        |
 | --------------- | ------------- | ------------------------------ |
 | id              | integer       | not null, primary key          |
-| username        | string        | not null, unique, indexed      |
-| display_name    | string        |                     |
+| fname           | string        | not null, indexed              |
 | email           | string        | not null, unique, indexed      |
 | password_digest | string        | not null                       |
 | gender          | string        | not null                       |
 | location        | string        | not null                       |
 | bio             | text          |                                |
 | age             | integer       | not null                       |
-| session_token   | string        | not null, unique, indexed      |
+| session_token   | string        | not null, unique               |
 | looking_for     | string        | not null, in: ['dating', 'friends'] |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
